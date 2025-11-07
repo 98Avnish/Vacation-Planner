@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#0b0c10; color:#eaecef; }
+a { color: inherit; text-decoration: none; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+.header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom: 16px; }
+.title { font-weight: 700; font-size: 22px; }
+.badge { border-radius: 999px; padding: 6px 12px; background: #14161a; border:1px solid #22262c; }
+
+.panel { background:#101216; border:1px solid #1f2329; border-radius: 12px; padding:16px; margin-bottom:16px; }
+.panel.month { margin-bottom: 20px; }
+.panel h3 { margin: 0 0 10px 0; font-size: 16px; font-weight: 700; }
+
+.weekHeader { display:grid; grid-template-columns: repeat(7, 1fr); gap:6px; margin-bottom:8px; font-size:12px; opacity:.7; }
+.weekHeader div { text-align:center; }
+
+.grid { display:grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.cell { position:relative; border-radius: 10px; padding:10px; min-height:78px; border:1px solid #1d2127; background:#0f1115; display:flex; flex-direction:column; gap:8px; }
+.cell:hover { border-color:#2b313a; }
+
+/* weekend visual tag (top-right dot) */
+.weekend::after {
+  content:'';
+  position:absolute;
+  top:6px; right:6px;
+  width:8px; height:8px; border-radius:50%;
+  background:#8b8bff;
+  opacity:.8;
+}
+
+.date { font-size: 12px; opacity:.9; }
+.day { font-size: 11px; opacity:.7; letter-spacing:.3px; }
+.select { width:100%; background:#0b0c10; color:#eaecef; border:1px solid #2b313a; border-radius:8px; padding:6px; font-size:12px; }
+
+.footer { font-size: 12px; opacity:.75; text-align:center; padding:10px 0; }
+.warning { background:#2a0f12; border:1px solid #5c1a22; color:#ffb4b4; border-radius:12px; padding:12px 14px; }
+.success { background:#0e2415; border:1px solid #1c522f; color:#b8f2c8; border-radius:12px; padding:12px 14px; }
+.controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+hr.sep { border:0; border-top:1px solid #1f2329; margin:12px 0; }
+
+.chartWrap { width:100%; height: 300px; margin-bottom: 6px; }
+.small { font-size: 11px; opacity: .7; }
+.bold { font-weight: 600; }
+
+/* Color codes for cells by status */
+.status-in { background:#0f2015; border-color:#164a2c; }
+.status-leave { background:#1f1b0a; border-color:#5a4d14; }
+.status-wfh { background:#231a0f; border-color:#5a3b14; }
+.status-awfh { background:#0f1e23; border-color:#14455a; }
+
+.empty-cell { border:1px dashed transparent; background:transparent; min-height:78px; }
